@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motion Timeline Composer</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <div id="app">
+      <h1>Motion Timeline Composer</h1>
+      
+      <div id="canvas-container"></div>
+      
+      <div id="timeline-container">
+        <div class="timeline-toolbar">
+          <button id="btn-play">再生</button>
+          <button id="btn-import" style="background: rgba(255,255,255,0.08); border: 1px solid var(--panel-border);">JSON読込</button>
+          <input type="file" id="input-json" accept=".json" style="display: none;" />
+          <span id="time-display">00:00.00 / 00:30.00</span>
+        </div>
+        
+        <div class="timeline-workspace" id="timeline-workspace">
+          <!-- 時間軸ルーラー -->
+          <div class="timeline-ruler" id="timeline-ruler"></div>
+          
+          <!-- トラック表示領域 -->
+          <div class="timeline-tracks" id="timeline-tracks">
+            <div class="timeline-track" data-track-type="motion">
+              <div class="track-label">Motion Track</div>
+              <div class="track-content" id="track-motion-content">
+                <!-- クリップが動的に追加されます -->
+              </div>
+            </div>
+          </div>
+          
+          <!-- 再生ヘッド -->
+          <div class="playhead" id="playhead">
+            <div class="playhead-handle"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

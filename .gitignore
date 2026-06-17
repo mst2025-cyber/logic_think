@@ -1,0 +1,13 @@
+# Dependency directories
+node_modules/
+product/node_modules/
+
+# Build outputs
+dist/
+product/dist/
+product/src-tauri/target/
+
+# Local/IDE configs
+.vscode/
+.idea/
+*.log

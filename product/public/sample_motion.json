@@ -1,0 +1,56 @@
+{
+  "name": "Waves Motion",
+  "duration": 10.0,
+  "keyframes": [
+    {
+      "time": 0.0,
+      "bones": {
+        "rightUpperArm": { "x": 0.0, "y": 0.0, "z": -1.3 },
+        "rightLowerArm": { "x": 0.0, "y": 0.0, "z": 0.0 },
+        "leftUpperArm": { "x": 0.0, "y": 0.0, "z": 1.3 },
+        "leftLowerArm": { "x": 0.0, "y": 0.0, "z": 0.0 }
+      }
+    },
+    {
+      "time": 2.0,
+      "bones": {
+        "rightUpperArm": { "x": 0.0, "y": 0.0, "z": -0.2 },
+        "rightLowerArm": { "x": 0.5, "y": 0.0, "z": 0.0 },
+        "leftUpperArm": { "x": 0.0, "y": 0.0, "z": 1.3 }
+      }
+    },
+    {
+      "time": 4.0,
+      "bones": {
+        "rightUpperArm": { "x": 0.0, "y": 0.0, "z": -1.3 },
+        "rightLowerArm": { "x": 0.0, "y": 0.0, "z": 0.0 },
+        "leftUpperArm": { "x": 0.0, "y": 0.0, "z": 0.2 },
+        "leftLowerArm": { "x": 0.5, "y": 0.0, "z": 0.0 }
+      }
+    },
+    {
+      "time": 6.0,
+      "bones": {
+        "rightUpperArm": { "x": 0.5, "y": 0.0, "z": -0.8 },
+        "leftUpperArm": { "x": 0.0, "y": 0.0, "z": 1.3 },
+        "leftLowerArm": { "x": 0.0, "y": 0.0, "z": 0.0 }
+      }
+    },
+    {
+      "time": 8.0,
+      "bones": {
+        "rightUpperArm": { "x": 0.0, "y": 0.0, "z": -1.3 },
+        "leftUpperArm": { "x": 0.5, "y": 0.0, "z": 0.8 }
+      }
+    },
+    {
+      "time": 10.0,
+      "bones": {
+        "rightUpperArm": { "x": 0.0, "y": 0.0, "z": -1.3 },
+        "rightLowerArm": { "x": 0.0, "y": 0.0, "z": 0.0 },
+        "leftUpperArm": { "x": 0.0, "y": 0.0, "z": 1.3 },
+        "leftLowerArm": { "x": 0.0, "y": 0.0, "z": 0.0 }
+      }
+    }
+  ]
+}
